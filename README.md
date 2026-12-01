@@ -19,34 +19,16 @@
 
 I design and build web apps and APIs — mostly solo, mostly in a week, mostly because I wanted the tool to exist. My work is reverse-engineering real services and rebuilding them as clean, self-hosted apps: file uploaders, media APIs, music streaming, news and utilities. No API keys, no accounts where I can avoid them.
 
-<table>
-  <tr>
-    <td width="50%">
-      <b>🔍 Reverse engineering</b><br>
-      Real services, rebuilt as clean self-hosted apps — same flows, no keys, no accounts.
-    </td>
-    <td width="50%">
-      <b>🔌 APIs &amp; scrapers</b><br>
-      Public-data APIs, media proxies and downloaders that run on real data — never mocks.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <b>🎵 Media &amp; streaming</b><br>
-      Music streaming, players, lyrics and archives — search, play, download, keep your library.
-    </td>
-    <td width="50%">
-      <b>📤 Uploaders &amp; tools</b><br>
-      File uploaders, pastebin, news and everyday utilities — fast, free, no sign-up.
-    </td>
-  </tr>
-</table>
+- **Reverse engineering** — real services, rebuilt as clean self-hosted apps. Same flows, no keys, no accounts.
+- **APIs & scrapers** — public-data APIs, media proxies and downloaders that run on real data. Never mocks.
+- **Media & streaming** — music streaming, players, lyrics and archives. Search, play, download, keep your library.
+- **Uploaders & tools** — file uploaders, pastebin, news and everyday utilities. Fast, free, no sign-up.
 
 | | |
 | :-- | :-- |
-| 🔭 **Building** | REST APIs · file uploaders · streaming & media apps |
-| 🌱 **Learning** | System design · deeper backend architecture |
-| ⚡ **How I ship** | Real data, real tests, no fake demos — if it is in a repo, it runs |
+| **Building** | REST APIs · file uploaders · streaming & media apps |
+| **Learning** | System design · deeper backend architecture |
+| **How I ship** | Real data, real tests, no fake demos — if it is in a repo, it runs |
 
 ## Tech stack
 
@@ -70,7 +52,23 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 14 public repos, all shipped in the first week — every one runs on real data, no mocks. One live demo so far ([MusicAPI](https://musicapiii.onrender.com)); the rest are self-hosted from their repos.
 
-### 🎵 Music & streaming
+### Spotlight
+
+<table>
+  <tr>
+    <td width="50%">
+      <b><a href="https://github.com/raihan-rifat07/MusicAPI">MusicAPI</a></b> — YouTube Music-style streaming web app: search, play, lyrics and recommendations powered by JioSaavn. The only project with a live demo.<br>
+      <sub>Python · JavaScript · Flask</sub> · <a href="https://musicapiii.onrender.com">Live</a> · <a href="https://github.com/raihan-rifat07/MusicAPI">Repo</a>
+    </td>
+    <td width="50%">
+      <b><a href="https://github.com/raihan-rifat07/SfileUploaderAPI">SfileUploaderAPI</a></b> — sfile.co fully reverse-engineered: search, browse, chunked upload and download flow with a Next.js UI.<br>
+      <sub>TypeScript · Next.js</sub> · <a href="https://github.com/raihan-rifat07/SfileUploaderAPI">Repo</a>
+    </td>
+  </tr>
+</table>
+
+<details open>
+<summary><h3>Music &amp; streaming</h3></summary>
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
@@ -78,7 +76,10 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** | Telegram music bot and Mini App — discover, stream and download music with lyrics, playlists and listening history. | JavaScript | [Repo](https://github.com/raihan-rifat07/MusifyBot) |
 | **[Lonley](https://github.com/raihan-rifat07/Lonley)** | Nostalgia-inspired music archive with an immersive player, song requests and curated collections. | JavaScript · Next.js | [Repo](https://github.com/raihan-rifat07/Lonley) |
 
-### 📤 Uploaders & hosting
+</details>
+
+<details open>
+<summary><h3>Uploaders &amp; hosting</h3></summary>
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
@@ -90,7 +91,10 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | **[ImgurAPI](https://github.com/raihan-rifat07/ImgurAPI)** | Self-hosted image/video uploader with a public Imgur gallery browser (Hot/Top/Random, search, tags). | JavaScript | [Repo](https://github.com/raihan-rifat07/ImgurAPI) |
 | **[Mediahost](https://github.com/raihan-rifat07/Mediahost)** | Self-hosted media hosting platform with multi-provider uploads, drag-and-drop file management and a gallery. | JavaScript | [Repo](https://github.com/raihan-rifat07/Mediahost) |
 
-### 🔌 APIs & utilities
+</details>
+
+<details open>
+<summary><h3>APIs &amp; utilities</h3></summary>
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
@@ -99,7 +103,11 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | **[NewsAPI](https://github.com/raihan-rifat07/NewsAPI)** | Multi-source news aggregator: 25 sources, video news + downloads, weather, breaking. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/NewsAPI) |
 | **[PasteBin](https://github.com/raihan-rifat07/PasteBin)** | Lightweight pastebin for snippets and text with shareable links. | JavaScript | [Repo](https://github.com/raihan-rifat07/PasteBin) |
 
-<p align="right"><a href="https://github.com/raihan-rifat07?tab=repositories"><b>All repositories →</b></a></p>
+</details>
+
+<p align="center">
+  <a href="https://github.com/raihan-rifat07?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/Browse_all_repositories-%E2%86%92-58a6ff?style=for-the-badge&logo=github"></a>
+</p>
 
 ## GitHub in numbers
 
@@ -127,19 +135,9 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Live telemetry
 
 <!-- TELEMETRY:START -->
-```text
-LIVE TELEMETRY  ·  SYNCED 2026-12-01 UTC  ·  @raihan-rifat07
-──────────────────────────────────────────────────────────────
-YEAR 2026      [██████████████████░░]  91.8%   Day 335 / 365
-ON GITHUB     [░░░░░░░░░░░░░░░░░░░░]  5 days since 2026-11-26
-PUBLIC REPOS  [████████████░░░░░░░░]  15 repos  ·  0 followers  ·  0 stars
-
-TOP LANGUAGES (by public repo)
-JavaScript   [████████░░░░░░░░░░░░]  40.0%   6 repos
-HTML         [█████░░░░░░░░░░░░░░░]  26.7%   4 repos
-TypeScript   [█████░░░░░░░░░░░░░░░]  26.7%   4 repos
-Python       [█░░░░░░░░░░░░░░░░░░░]   6.7%   1 repos
-```
+<p align="center">
+  <img src="assets/telemetry.svg" alt="Live telemetry — year progress, time on GitHub, public repos and top languages" width="100%">
+</p>
 <!-- TELEMETRY:END -->
 
 ## Recent activity
