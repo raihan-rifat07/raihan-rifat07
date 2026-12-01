@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Raihan — Developer, builder of web apps and APIs">
+  <rect x="1" y="1" width="1198" height="298" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="48" y="118" width="64" height="4" rx="2" fill="#58a6ff"/>
+  <text x="48" y="92" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Raihan</text>
+  <text x="48" y="152" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#8b949e">Developer · Builder · Shipper of web apps &amp; APIs</text>
+  <text x="48" y="196" font-family="'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="18" fill="#58a6ff">python · javascript · typescript · fastapi · flask · react · next.js</text>
+  <text x="48" y="248" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#8b949e">New on GitHub — shipping real projects, daily.</text>
+  <circle cx="1136" cy="52" r="10" fill="none" stroke="#58a6ff" stroke-width="2"/>
+  <circle cx="1136" cy="52" r="4" fill="#58a6ff"/>
+  <circle cx="1108" cy="52" r="10" fill="none" stroke="#30363d" stroke-width="2"/>
+  <circle cx="1080" cy="52" r="10" fill="none" stroke="#30363d" stroke-width="2"/>
+</svg>

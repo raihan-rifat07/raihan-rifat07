@@ -1,0 +1,141 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Raihan — Developer, builder of web apps and APIs" src="assets/hero-light.svg" width="100%">
+</picture>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=900&lines=Hi%2C+I%27m+Raihan;I+build+web+apps+%26+APIs;Python%2C+JavaScript%2C+TypeScript;Ship+first.+Iterate+fast." alt="Typing intro">
+</p>
+
+<p align="center">
+  <a href="https://github.com/raihan-rifat07?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/raihan-rifat07?style=flat-square&logo=github&label=followers&color=58a6ff"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=raihan-rifat07&style=flat-square&color=58a6ff&label=profile+views">
+  <img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fraihan-rifat07&query=%24.public_repos&label=public%20repos&style=flat-square&color=58a6ff&logo=github">
+  <img alt="Open to collabs" src="https://img.shields.io/badge/Open_to-collaborations-2ea043?style=flat-square">
+</p>
+
+## About
+
+I design and build web apps and APIs — mostly solo, mostly in a week, mostly because I wanted the tool to exist. My work is reverse-engineering real services and rebuilding them as clean, self-hosted apps: file uploaders, media APIs, music streaming, news and utilities. No API keys, no accounts where I can avoid them.
+
+- 🔭 **Building:** REST APIs · file uploaders · streaming & media apps
+- 🌱 **Learning:** System design · deeper backend architecture
+- ⚡ **How I ship:** real data, real tests, no fake demos — if it is in a repo, it runs
+
+## Tech stack
+
+<div align="center">
+
+<b>Languages &amp; Frameworks</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,js,ts,html,css,tailwind,react,nextjs,nodejs,fastapi,flask,kotlin&perline=12&theme=dark">
+  <img alt="Languages and frameworks" src="https://skillicons.dev/icons?i=python,js,ts,html,css,tailwind,react,nextjs,nodejs,fastapi,flask,kotlin&perline=12&theme=light">
+</picture>
+<br><br>
+<b>Tools &amp; Platforms</b><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,androidstudio,vercel&perline=7&theme=dark">
+  <img alt="Tools and platforms" src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,androidstudio,vercel&perline=7&theme=light">
+</picture>
+
+</div>
+
+## Featured projects
+
+| Project | What it is | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **[MusicAPI](https://github.com/raihan-rifat07/MusicAPI)** | YouTube Music-style streaming web app — search, play, lyrics and recommendations powered by JioSaavn. | Python · JavaScript · Flask | [Repo](https://github.com/raihan-rifat07/MusicAPI) · [Live](https://musicapiii.onrender.com) |
+| **[SfileUploaderAPI](https://github.com/raihan-rifat07/SfileUploaderAPI)** | sfile.co reverse-engineered: search, browse, chunked upload and download flow with a Next.js UI. | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/SfileUploaderAPI) |
+| **[PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI)** | Unlimited Pinterest search + downloader. No API key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/PinterestAPI) |
+| **[CatboxAPI](https://github.com/raihan-rifat07/CatboxAPI)** | Upload any file to Catbox and get a direct link. Up to 200 MB, no account, no key. | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/CatboxAPI) |
+| **[IslamicAPI](https://github.com/raihan-rifat07/IslamicAPI)** | Quran, audio recitation, prayer times, Qibla, Hijri calendar, hadith, tafsir and duas. No key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/IslamicAPI) |
+| **[NewsAPI](https://github.com/raihan-rifat07/NewsAPI)** | Multi-source news aggregator: 25 sources, video news + downloads, weather, breaking. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/NewsAPI) |
+
+<p align="right"><a href="https://github.com/raihan-rifat07?tab=repositories"><b>All repositories →</b></a></p>
+
+### More
+
+- **[UploadKonAPI](https://github.com/raihan-rifat07/UploadKonAPI)** — upload any file to uploadkon.ir without an account; files auto-delete after 15 days.
+- **[TmpfilesAPI](https://github.com/raihan-rifat07/TmpfilesAPI)** — upload a file, get a self-destructing download link (1 hour, up to 100 MB).
+- **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** — Telegram music bot and Mini App: discover, stream and download music with lyrics and playlists.
+- **[ImgurAPI](https://github.com/raihan-rifat07/ImgurAPI)** — self-hosted image/video uploader with a public Imgur gallery browser.
+- **[FastPicAPI](https://github.com/raihan-rifat07/FastPicAPI)** — fastpic.org guest image hosting, fully reverse-engineered.
+- **[Mediahost](https://github.com/raihan-rifat07/Mediahost)** — self-hosted media hosting platform with multi-provider uploads and a gallery.
+- **[Lonley](https://github.com/raihan-rifat07/Lonley)** — nostalgia-inspired music archive with an immersive player and curated collections.
+- **[PasteBin](https://github.com/raihan-rifat07/PasteBin)** — lightweight pastebin for snippets and text with shareable links.
+
+## GitHub in numbers
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raihan-rifat07&theme=github_dark" alt="GitHub profile details" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raihan-rifat07&theme=github_dark" alt="GitHub stats" width="49%">
+  <img src="https://streak-stats.demolab.com?user=raihan-rifat07&theme=dark&hide_border=true&border_radius=6" alt="GitHub contribution streak" width="49%">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raihan-rifat07&theme=github_dark" alt="Repos per language" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raihan-rifat07&theme=github_dark" alt="Most commit language" width="49%">
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raihan-rifat07/raihan-rifat07/output/snake-dark.svg">
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/raihan-rifat07/raihan-rifat07/output/snake.svg" width="100%">
+</picture>
+</p>
+
+## Live telemetry
+
+<!-- TELEMETRY:START -->
+```text
+LIVE TELEMETRY  ·  SYNCED 2026-12-01 UTC  ·  @raihan-rifat07
+──────────────────────────────────────────────────────────────
+YEAR 2026      [██████████████████░░]  91.8%   Day 335 / 365
+ON GITHUB     [░░░░░░░░░░░░░░░░░░░░]  5 days since 2026-11-26
+PUBLIC REPOS  [███████████░░░░░░░░░]  14 repos  ·  0 followers  ·  0 stars
+
+TOP LANGUAGES (by public repo)
+JavaScript   [█████████░░░░░░░░░░░]  42.9%   6 repos
+HTML         [██████░░░░░░░░░░░░░░]  28.6%   4 repos
+TypeScript   [██████░░░░░░░░░░░░░░]  28.6%   4 repos
+```
+<!-- TELEMETRY:END -->
+
+## Recent activity
+
+<!-- ACTIVITY:START -->
+- [Mediahost](https://github.com/raihan-rifat07/Mediahost) · `2026-12-01` · JavaScript — A self-hosted media hosting platform with multi-provider uploads, drag-and-drop file ma…
+- [Lonley](https://github.com/raihan-rifat07/Lonley) · `2026-12-01` · JavaScript — A nostalgia-inspired music archive built with Next.js, featuring an immersive music pla…
+- [IslamicAPI](https://github.com/raihan-rifat07/IslamicAPI) · `2026-12-01` · HTML — IslamicAPI — Quran (alquran.cloud + Quran.com), audio recitation, prayer times, Qibla, …
+- [ImgurAPI](https://github.com/raihan-rifat07/ImgurAPI) · `2026-12-01` · JavaScript — ImgurAPI — self-hosted image/video uploader (local storage + optional Imgur destination…
+- [FastPicAPI](https://github.com/raihan-rifat07/FastPicAPI) · `2026-12-01` · HTML — FastPic (fastpic.org) guest image hosting — full reverse engineering, no API key, same …
+<!-- ACTIVITY:END -->
+
+<details>
+<summary><b>Journey</b></summary>
+
+<br>
+
+| When | Milestone |
+| :-- | :-- |
+| **2026-11-26** | Joined GitHub. |
+| **2026-11-30** | 14 public repositories live — uploaders, media APIs, music streaming, news and utilities, all shipped in the first week. |
+| **2026-12-01** | This profile: automated README — contribution snake, live telemetry and recent activity refresh on their own. |
+
+</details>
+
+## Connect
+
+<p align="center">Open to collaborations and open source. If you have an idea, let's talk.</p>
+
+<p align="center">
+  <a href="https://github.com/raihan-rifat07"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-raihan--rifat07-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
+---
+
+<sub>This profile updates itself — contribution snake, telemetry and recent activity run on GitHub Actions. No secrets, no third-party keys.</sub>
