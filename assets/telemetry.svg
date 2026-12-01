@@ -1,0 +1,34 @@
+<svg width="960" height="360" viewBox="0 0 960 360" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="959.5" height="359.5" rx="6" fill="#0d1117" stroke="#21262d"/>
+<text x="28" y="38" font-size="15" font-weight="600" fill="#e6edf3">LIVE TELEMETRY</text>
+<text x="932" y="38" font-size="12" fill="#8b949e" text-anchor="end">SYNCED 2026-12-01 UTC  ·  @raihan-rifat07</text>
+<text x="28" y="72" font-size="13" fill="#8b949e">YEAR 2026</text>
+<rect x="180" y="62" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="62" width="514.0" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="72" font-size="13" fill="#e6edf3">91.8%  ·  Day 335 / 365</text>
+<text x="28" y="110" font-size="13" fill="#8b949e">ON GITHUB</text>
+<rect x="180" y="100" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="100" width="7.7" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="110" font-size="13" fill="#e6edf3">5 days since 2026-11-26</text>
+<text x="28" y="148" font-size="13" fill="#8b949e">PUBLIC REPOS</text>
+<rect x="180" y="138" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="138" width="336.0" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="148" font-size="13" fill="#e6edf3">15 repos  ·  0 followers  ·  0 stars</text>
+<text x="28" y="188" font-size="12" font-weight="600" letter-spacing="1" fill="#8b949e">TOP LANGUAGES — BY PUBLIC REPO</text>
+<text x="28" y="218" font-size="13" fill="#e6edf3">JavaScript</text>
+<rect x="180" y="208" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="208" width="224.0" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="218" font-size="13" fill="#8b949e">40.0%  ·  6 repos</text>
+<text x="28" y="250" font-size="13" fill="#e6edf3">HTML</text>
+<rect x="180" y="240" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="240" width="149.3" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="250" font-size="13" fill="#8b949e">26.7%  ·  4 repos</text>
+<text x="28" y="282" font-size="13" fill="#e6edf3">TypeScript</text>
+<rect x="180" y="272" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="272" width="149.3" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="282" font-size="13" fill="#8b949e">26.7%  ·  4 repos</text>
+<text x="28" y="314" font-size="13" fill="#e6edf3">Python</text>
+<rect x="180" y="304" width="560" height="10" rx="5" fill="#21262d"/>
+<rect x="180" y="304" width="37.3" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="314" font-size="13" fill="#8b949e">6.7%  ·  1 repos</text>
+</svg>
