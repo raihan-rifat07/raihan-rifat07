@@ -19,9 +19,34 @@
 
 I design and build web apps and APIs — mostly solo, mostly in a week, mostly because I wanted the tool to exist. My work is reverse-engineering real services and rebuilding them as clean, self-hosted apps: file uploaders, media APIs, music streaming, news and utilities. No API keys, no accounts where I can avoid them.
 
-- 🔭 **Building:** REST APIs · file uploaders · streaming & media apps
-- 🌱 **Learning:** System design · deeper backend architecture
-- ⚡ **How I ship:** real data, real tests, no fake demos — if it is in a repo, it runs
+<table>
+  <tr>
+    <td width="50%">
+      <b>🔍 Reverse engineering</b><br>
+      Real services, rebuilt as clean self-hosted apps — same flows, no keys, no accounts.
+    </td>
+    <td width="50%">
+      <b>🔌 APIs &amp; scrapers</b><br>
+      Public-data APIs, media proxies and downloaders that run on real data — never mocks.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🎵 Media &amp; streaming</b><br>
+      Music streaming, players, lyrics and archives — search, play, download, keep your library.
+    </td>
+    <td width="50%">
+      <b>📤 Uploaders &amp; tools</b><br>
+      File uploaders, pastebin, news and everyday utilities — fast, free, no sign-up.
+    </td>
+  </tr>
+</table>
+
+| | |
+| :-- | :-- |
+| 🔭 **Building** | REST APIs · file uploaders · streaming & media apps |
+| 🌱 **Learning** | System design · deeper backend architecture |
+| ⚡ **How I ship** | Real data, real tests, no fake demos — if it is in a repo, it runs |
 
 ## Tech stack
 
@@ -41,29 +66,40 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 </div>
 
-## Featured projects
+## All projects
 
-| Project | What it is | Stack | Links |
+14 public repos, all shipped in the first week — every one runs on real data, no mocks. One live demo so far ([MusicAPI](https://musicapiii.onrender.com)); the rest are self-hosted from their repos.
+
+### 🎵 Music & streaming
+
+| Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
 | **[MusicAPI](https://github.com/raihan-rifat07/MusicAPI)** | YouTube Music-style streaming web app — search, play, lyrics and recommendations powered by JioSaavn. | Python · JavaScript · Flask | [Repo](https://github.com/raihan-rifat07/MusicAPI) · [Live](https://musicapiii.onrender.com) |
+| **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** | Telegram music bot and Mini App — discover, stream and download music with lyrics, playlists and listening history. | JavaScript | [Repo](https://github.com/raihan-rifat07/MusifyBot) |
+| **[Lonley](https://github.com/raihan-rifat07/Lonley)** | Nostalgia-inspired music archive with an immersive player, song requests and curated collections. | JavaScript · Next.js | [Repo](https://github.com/raihan-rifat07/Lonley) |
+
+### 📤 Uploaders & hosting
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
 | **[SfileUploaderAPI](https://github.com/raihan-rifat07/SfileUploaderAPI)** | sfile.co reverse-engineered: search, browse, chunked upload and download flow with a Next.js UI. | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/SfileUploaderAPI) |
-| **[PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI)** | Unlimited Pinterest search + downloader. No API key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/PinterestAPI) |
 | **[CatboxAPI](https://github.com/raihan-rifat07/CatboxAPI)** | Upload any file to Catbox and get a direct link. Up to 200 MB, no account, no key. | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/CatboxAPI) |
+| **[UploadKonAPI](https://github.com/raihan-rifat07/UploadKonAPI)** | Upload any file to uploadkon.ir without an account; files auto-delete after 15 days. | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/UploadKonAPI) |
+| **[TmpfilesAPI](https://github.com/raihan-rifat07/TmpfilesAPI)** | Upload a file, get a self-destructing download link (1 hour, up to 100 MB). | TypeScript · Next.js | [Repo](https://github.com/raihan-rifat07/TmpfilesAPI) |
+| **[FastPicAPI](https://github.com/raihan-rifat07/FastPicAPI)** | fastpic.org guest image hosting, fully reverse-engineered. No API key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/FastPicAPI) |
+| **[ImgurAPI](https://github.com/raihan-rifat07/ImgurAPI)** | Self-hosted image/video uploader with a public Imgur gallery browser (Hot/Top/Random, search, tags). | JavaScript | [Repo](https://github.com/raihan-rifat07/ImgurAPI) |
+| **[Mediahost](https://github.com/raihan-rifat07/Mediahost)** | Self-hosted media hosting platform with multi-provider uploads, drag-and-drop file management and a gallery. | JavaScript | [Repo](https://github.com/raihan-rifat07/Mediahost) |
+
+### 🔌 APIs & utilities
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **[PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI)** | Unlimited Pinterest search + downloader. No API key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/PinterestAPI) |
 | **[IslamicAPI](https://github.com/raihan-rifat07/IslamicAPI)** | Quran, audio recitation, prayer times, Qibla, Hijri calendar, hadith, tafsir and duas. No key. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/IslamicAPI) |
 | **[NewsAPI](https://github.com/raihan-rifat07/NewsAPI)** | Multi-source news aggregator: 25 sources, video news + downloads, weather, breaking. | HTML · JavaScript | [Repo](https://github.com/raihan-rifat07/NewsAPI) |
+| **[PasteBin](https://github.com/raihan-rifat07/PasteBin)** | Lightweight pastebin for snippets and text with shareable links. | JavaScript | [Repo](https://github.com/raihan-rifat07/PasteBin) |
 
 <p align="right"><a href="https://github.com/raihan-rifat07?tab=repositories"><b>All repositories →</b></a></p>
-
-### More
-
-- **[UploadKonAPI](https://github.com/raihan-rifat07/UploadKonAPI)** — upload any file to uploadkon.ir without an account; files auto-delete after 15 days.
-- **[TmpfilesAPI](https://github.com/raihan-rifat07/TmpfilesAPI)** — upload a file, get a self-destructing download link (1 hour, up to 100 MB).
-- **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** — Telegram music bot and Mini App: discover, stream and download music with lyrics and playlists.
-- **[ImgurAPI](https://github.com/raihan-rifat07/ImgurAPI)** — self-hosted image/video uploader with a public Imgur gallery browser.
-- **[FastPicAPI](https://github.com/raihan-rifat07/FastPicAPI)** — fastpic.org guest image hosting, fully reverse-engineered.
-- **[Mediahost](https://github.com/raihan-rifat07/Mediahost)** — self-hosted media hosting platform with multi-provider uploads and a gallery.
-- **[Lonley](https://github.com/raihan-rifat07/Lonley)** — nostalgia-inspired music archive with an immersive player and curated collections.
-- **[PasteBin](https://github.com/raihan-rifat07/PasteBin)** — lightweight pastebin for snippets and text with shareable links.
 
 ## GitHub in numbers
 
