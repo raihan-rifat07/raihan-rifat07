@@ -140,6 +140,34 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 </p>
 <!-- TELEMETRY:END -->
 
+## Metrics
+
+<!-- METRICS:START -->
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.topics.svg" alt="Starred topics" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.stars.svg" alt="Recently starred repositories" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.contributors.svg" alt="Repository contributors by contribution type" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.reactions.svg" alt="Comment reactions" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.achievements.svg" alt="Achievements" width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/metrics/metrics.plugin.pagespeed.svg" alt="PageSpeed scores with detailed report" width="100%">
+</p>
+<!-- METRICS:END -->
+
 ## Recent activity
 
 <!-- ACTIVITY:START -->
@@ -160,6 +188,7 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | **2026-11-26** | Joined GitHub. |
 | **2026-11-30** | 14 public repositories live — uploaders, media APIs, music streaming, news and utilities, all shipped in the first week. |
 | **2026-12-01** | This profile: automated README — contribution snake, live telemetry and recent activity refresh on their own. |
+| **2026-12-02** | Metrics: contributors, starred topics, recently starred repos, comment reactions, achievements and PageSpeed refresh daily. |
 
 </details>
 
@@ -173,4 +202,4 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 ---
 
-<sub>This profile updates itself — contribution snake, telemetry and recent activity run on GitHub Actions. No secrets, no third-party keys.</sub>
+<sub>This profile updates itself — contribution snake, telemetry, recent activity and metrics run on GitHub Actions. Metrics uses a personal access token stored as a repository secret; no other third-party keys.</sub>
