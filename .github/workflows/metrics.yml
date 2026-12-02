@@ -46,6 +46,11 @@ jobs:
           filename: metrics.plugin.contributors.svg
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           user: raihan-rifat07
+          # Repository mode: the contributors plugin analyses a single
+          # repository, and the repository template only works in this
+          # mode (without `repo:` the action runs in user mode and the
+          # step fails with "template not supported for: user").
+          repo: raihan-rifat07/raihan-rifat07
           template: repository
           config_display: columns
           config_timezone: Asia/Dhaka
@@ -145,8 +150,15 @@ jobs:
         run: |
           set +e
           ls /metrics_renders/ 2>/dev/null
-          sudo mkdir -p assets/metrics
+          # NOTE: do NOT sudo mkdir — a root-owned assets/metrics/ breaks
+          # the git rebase below (git cannot remove root-owned files when
+          # replaying the commit, and the pick then fails on "untracked
+          # files would be overwritten"). Only the mv needs sudo (renders
+          # are written by docker as root); chown the result back to the
+          # runner user before any git operation touches it.
+          mkdir -p assets/metrics
           sudo mv /metrics_renders/metrics.plugin.*.svg assets/metrics/ 2>/dev/null
+          sudo chown -R $(id -un):$(id -gn) assets/metrics
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/metrics/
