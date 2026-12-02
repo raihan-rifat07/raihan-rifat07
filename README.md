@@ -159,9 +159,14 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
   <img src="assets/metrics/metrics.plugin.reactions.svg" alt="Comment reactions" width="100%">
 </p>
 
+<!-- Achievements embed removed for now: lowlighter/metrics renders an
+     "Unexpected error" box instead of achievements (its query uses the
+     deprecated classic Projects API). The SVG still regenerates daily;
+     re-add the embed below once upstream fixes it:
 <p align="center">
   <img src="assets/metrics/metrics.plugin.achievements.svg" alt="Achievements" width="100%">
 </p>
+-->
 
 <p align="center">
   <img src="assets/metrics/metrics.plugin.pagespeed.svg" alt="PageSpeed scores with detailed report" width="100%">

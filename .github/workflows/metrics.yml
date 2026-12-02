@@ -50,7 +50,10 @@ jobs:
           # repository, and the repository template only works in this
           # mode (without `repo:` the action runs in user mode and the
           # step fails with "template not supported for: user").
-          repo: raihan-rifat07/raihan-rifat07
+          # NOTE: `repo:` is the repository NAME only, not owner/name —
+          # the template passes it straight to the API as the repo name,
+          # so owner/name 404s with "user not found".
+          repo: raihan-rifat07
           template: repository
           config_display: columns
           config_timezone: Asia/Dhaka
@@ -111,6 +114,13 @@ jobs:
           plugin_reactions_limit: 6
 
       - name: Achievements
+        # NOTE: this step currently renders an "Unexpected error" box, not
+        # achievements — an upstream lowlighter/metrics bug: its query
+        # asks for `user.projects` (classic Projects), which GitHub's API
+        # now rejects ("Projects (classic) is being deprecated"). No
+        # plugin input avoids that field, so the embed below is removed
+        # from the README until upstream fixes it. The step stays so the
+        # SVG regenerates daily and the embed can come straight back.
         uses: lowlighter/metrics@latest
         if: ${{ success() || failure() }}
         with:
@@ -144,6 +154,10 @@ jobs:
           plugin_pagespeed: yes
           plugin_pagespeed_url: https://github.com/raihan-rifat07
           plugin_pagespeed_detailed: yes
+          plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}
+          # Free Google PageSpeed API key as repo secret PAGESPEED_TOKEN.
+          # Optional (empty = no token): without one the API rate-limits
+          # (429) and the card shows an error instead of scores.
 
       - name: Commit metrics
         if: ${{ success() || failure() }}
