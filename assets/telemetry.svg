@@ -1,15 +1,15 @@
 <svg width="960" height="360" viewBox="0 0 960 360" fill="none" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <rect x="0.5" y="0.5" width="959.5" height="359.5" rx="6" fill="#0d1117" stroke="#21262d"/>
 <text x="28" y="38" font-size="15" font-weight="600" fill="#e6edf3">LIVE TELEMETRY</text>
-<text x="932" y="38" font-size="12" fill="#8b949e" text-anchor="end">SYNCED 2026-12-01 UTC  ·  @raihan-rifat07</text>
+<text x="932" y="38" font-size="12" fill="#8b949e" text-anchor="end">SYNCED 2026-12-02 UTC  ·  @raihan-rifat07</text>
 <text x="28" y="72" font-size="13" fill="#8b949e">YEAR 2026</text>
 <rect x="180" y="62" width="560" height="10" rx="5" fill="#21262d"/>
-<rect x="180" y="62" width="514.0" height="10" rx="5" fill="#58a6ff"/>
-<text x="760" y="72" font-size="13" fill="#e6edf3">91.8%  ·  Day 335 / 365</text>
+<rect x="180" y="62" width="515.5" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="72" font-size="13" fill="#e6edf3">92.1%  ·  Day 336 / 365</text>
 <text x="28" y="110" font-size="13" fill="#8b949e">ON GITHUB</text>
 <rect x="180" y="100" width="560" height="10" rx="5" fill="#21262d"/>
-<rect x="180" y="100" width="7.7" height="10" rx="5" fill="#58a6ff"/>
-<text x="760" y="110" font-size="13" fill="#e6edf3">5 days since 2026-11-26</text>
+<rect x="180" y="100" width="9.2" height="10" rx="5" fill="#58a6ff"/>
+<text x="760" y="110" font-size="13" fill="#e6edf3">6 days since 2026-11-26</text>
 <text x="28" y="148" font-size="13" fill="#8b949e">PUBLIC REPOS</text>
 <rect x="180" y="138" width="560" height="10" rx="5" fill="#21262d"/>
 <rect x="180" y="138" width="336.0" height="10" rx="5" fill="#58a6ff"/>
