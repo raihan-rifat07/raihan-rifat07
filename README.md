@@ -176,11 +176,11 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- [runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev) · `2026-12-12` · JavaScript — Self-hosted GitHub Actions runners on demand — run workflows on your own machines.
+- [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-12` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
 - [PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader) · `2026-12-11` · JavaScript — PrimeDownloader is a multi-platform video downloader supporting YouTube, Instagram, Tik…
 - [IpAPI](https://github.com/raihan-rifat07/IpAPI) · `2026-12-11` · TypeScript — IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, curre…
 - [PasteBin](https://github.com/raihan-rifat07/PasteBin) · `2026-12-11` · TypeScript — A minimalist Pastebin-style platform designed for speed and simplicity. Create, share, …
-- [register](https://github.com/raihan-rifat07/register) · `2026-12-09` · JavaScript — Grab your own sweet-looking '.is-a.dev' subdomain.
-- [runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev) · `2026-12-09` · JavaScript — Grab your own cool 'runs-on.dev' subdomain to use for free forever.
 <!-- ACTIVITY:END -->
 
 <details>
