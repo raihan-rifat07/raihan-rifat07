@@ -132,6 +132,10 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 </picture>
 </p>
 
+<p align="center">
+  <a href="https://gitfut.com/raihan-rifat07"><img src="https://gitfut.com/raihan-rifat07.png" alt="GitFut card — Raihan, 58 Bronze CAM" width="240"></a>
+</p>
+
 ## Live telemetry
 
 <!-- TELEMETRY:START -->
