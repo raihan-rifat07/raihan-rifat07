@@ -176,11 +176,11 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- [IPTV](https://github.com/raihan-rifat07/IPTV) · `2026-12-15` · TypeScript — IPTV streaming platform with channel lists, player UI, and playlist auto-update support.
 - [RaihanAPI](https://github.com/raihan-rifat07/RaihanAPI) · `2026-12-14` · JavaScript — Free REST API Platform - developer tools, AI, downloads, and more.
 - [GloryAPI](https://github.com/raihan-rifat07/GloryAPI) · `2026-12-13` · HTML — Rahat Glory panel rebuild — Free Fire guild glory farming panel: credits, bot squads, l…
 - [runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev) · `2026-12-12` · JavaScript — Self-hosted GitHub Actions runners on demand — run workflows on your own machines.
 - [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-12` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
-- [PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader) · `2026-12-11` · JavaScript — PrimeDownloader is a multi-platform video downloader supporting YouTube, Instagram, Tik…
 <!-- ACTIVITY:END -->
 
 <details>
