@@ -5,9 +5,8 @@ Run from the repo root:
 """
 
 import unittest
-from datetime import date
 
-from profile.achievements import build_achievements_svg, parse_achievements
+from profile.achievements import build_achievements_body, parse_achievements
 
 FIXTURE = """
 <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Achievement: Quickdraw">
@@ -33,16 +32,17 @@ class TestParseAchievements(unittest.TestCase):
         self.assertEqual(parse_achievements("<html></html>"), [])
 
 
-class TestBuildSvg(unittest.TestCase):
-    def test_contains_names_rules_and_tier(self):
+class TestBuildBody(unittest.TestCase):
+    def test_uses_real_badge_images_and_tier(self):
         ach = parse_achievements(FIXTURE)
-        svg = build_achievements_svg(ach, date(2026, 12, 20), dark=True)
-        self.assertIn("Quickdraw", svg)
-        self.assertIn("Pull Shark", svg)
-        self.assertIn("Next tier: 16 merged PRs", svg)
-        self.assertIn("BRONZE", svg)
-        light = build_achievements_svg(ach, date(2026, 12, 20), dark=False)
-        self.assertNotEqual(svg, light)
+        body = build_achievements_body(ach)
+        # the real GitHub badge images, not drawn copies
+        self.assertIn("pull-shark-bronze-aaaa1111bbbb.png", body)
+        self.assertIn("quickdraw-default-39c6aec8ff89.png", body)
+        self.assertIn("**Pull Shark**", body)
+        self.assertIn("Bronze", body)
+        self.assertIn("Next tier: 16 merged PRs", body)
+        self.assertIn("?tab=achievements", body)
 
 
 if __name__ == "__main__":

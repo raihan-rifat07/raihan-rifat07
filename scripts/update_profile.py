@@ -24,11 +24,9 @@ the built-in GITHUB_TOKEN in Actions) and rewrites four marker blocks:
       a shields badge with the total star count across public repos.
 
   <!-- ACHIEVEMENTS:START --> ... <!-- ACHIEVEMENTS:END -->
-      a <picture> embed of assets/achievements-dark.svg /
-      assets/achievements-light.svg, rendered here from the public
-      achievements tab (the playground way: real data -> local SVG).
-      Fail-soft: if the tab cannot be fetched or parsed, the old SVGs
-      and the old block stay untouched.
+      the real GitHub achievement badge images (parsed from the public
+      achievements tab, refreshed daily). Fail-soft: if the tab cannot
+      be fetched or parsed, the old block stays untouched.
 
 Stdlib only. Safe to run locally: `GITHUB_TOKEN=... python3 scripts/update_profile.py`
 (or without a token — unauthenticated requests are rate-limited to 60/hr).
@@ -42,7 +40,6 @@ from profile.achievements import (
     ACHIEVEMENTS_END,
     ACHIEVEMENTS_START,
     build_achievements_body,
-    build_achievements_svg,
     fetch_achievements,
 )
 from profile.activity import build_activity
@@ -55,12 +52,6 @@ from profile.telemetry import build_telemetry_body, build_telemetry_svg
 
 README_PATH = os.path.join(os.path.dirname(__file__), "..", "README.md")
 SVG_PATH = os.path.join(os.path.dirname(__file__), "..", "assets", "telemetry.svg")
-ACH_SVG_DARK = os.path.join(
-    os.path.dirname(__file__), "..", "assets", "achievements-dark.svg"
-)
-ACH_SVG_LIGHT = os.path.join(
-    os.path.dirname(__file__), "..", "assets", "achievements-light.svg"
-)
 
 TELEMETRY_START = "<!-- TELEMETRY:START -->"
 TELEMETRY_END = "<!-- TELEMETRY:END -->"
@@ -114,9 +105,6 @@ def main():
         print(f"achievements skipped: {exc}")
         achievements = []
     if achievements:
-        for dark, path in ((True, ACH_SVG_DARK), (False, ACH_SVG_LIGHT)):
-            with open(path, "w", encoding="utf-8") as f:
-                f.write(build_achievements_svg(achievements, today, dark=dark))
         readme = replace_block(
             readme, ACHIEVEMENTS_START, ACHIEVEMENTS_END,
             build_achievements_body(achievements),

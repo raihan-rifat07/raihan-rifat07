@@ -183,11 +183,17 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 <!-- ACHIEVEMENTS:START -->
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/achievements-dark.svg">
-  <img alt="Achievements — Quickdraw, Pull Shark, YOLO" src="assets/achievements-light.svg" width="100%">
-</picture>
+  <a href="https://github.com/raihan-rifat07?tab=achievements">
+    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="90" alt="Achievement: Quickdraw">
+    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Achievement: Pull Shark">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO">
+  </a>
 </p>
+
+|  |  |  |
+| :-- | :-- | :-- |
+| **Quickdraw** | **Pull Shark** | **YOLO** |
+| Issue/PR closed within 5 minutes | 2 pull requests merged · Next tier: 16 merged PRs | Merged a PR without review |
 <!-- ACHIEVEMENTS:END -->
 
 ## Live telemetry
