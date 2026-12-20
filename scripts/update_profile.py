@@ -23,10 +23,6 @@ the built-in GITHUB_TOKEN in Actions) and rewrites four marker blocks:
   <!-- TOTAL-STARS:START --> ... <!-- TOTAL-STARS:END -->
       a shields badge with the total star count across public repos.
 
-  <!-- ACHIEVEMENTS:START --> ... <!-- ACHIEVEMENTS:END -->
-      the real GitHub achievement badge images (parsed from the public
-      achievements tab, refreshed daily). Fail-soft: if the tab cannot
-      be fetched or parsed, the old block stays untouched.
 
 Stdlib only. Safe to run locally: `GITHUB_TOKEN=... python3 scripts/update_profile.py`
 (or without a token — unauthenticated requests are rate-limited to 60/hr).
@@ -36,12 +32,6 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from profile.achievements import (
-    ACHIEVEMENTS_END,
-    ACHIEVEMENTS_START,
-    build_achievements_body,
-    fetch_achievements,
-)
 from profile.activity import build_activity
 from profile.badges import build_total_stars_badge
 from profile.config import LIVE_WORKERS, USERNAME
@@ -99,24 +89,12 @@ def main():
         build_total_stars_badge(total_stars),
     )
 
-    try:
-        achievements = fetch_achievements(USERNAME)
-    except Exception as exc:  # tab fetch/parse failed — keep old block
-        print(f"achievements skipped: {exc}")
-        achievements = []
-    if achievements:
-        readme = replace_block(
-            readme, ACHIEVEMENTS_START, ACHIEVEMENTS_END,
-            build_achievements_body(achievements),
-        )
-
     with open(README_PATH, "w", encoding="utf-8") as f:
         f.write(readme)
 
     print(f"README updated: {len(repos)} public repos, "
           f"{total_stars} total stars, "
           f"{sum(live.values())} live demos, "
-          f"{len(achievements)} achievements, "
           f"synced {today.isoformat()}")
     print(f"telemetry SVG written: {SVG_PATH}")
 

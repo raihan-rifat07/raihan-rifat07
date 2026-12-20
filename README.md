@@ -179,23 +179,6 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
   <a href="https://gitfut.com/raihan-rifat07?country=AR"><img src="https://gitfut.com/raihan-rifat07.png?country=AR" alt="GitFut card — Raihan, 58 Bronze CAM" width="240"></a>
 </p>
 
-## Achievements
-
-<!-- ACHIEVEMENTS:START -->
-<p align="center">
-  <a href="https://github.com/raihan-rifat07?tab=achievements">
-    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="90" alt="Achievement: Quickdraw">
-    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="90" alt="Achievement: Pull Shark">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="90" alt="Achievement: YOLO">
-  </a>
-</p>
-
-|  |  |  |
-| :-- | :-- | :-- |
-| **Quickdraw** | **Pull Shark** | **YOLO** |
-| Issue/PR closed within 5 minutes | 2 pull requests merged · Next tier: 16 merged PRs | Merged a PR without review |
-<!-- ACHIEVEMENTS:END -->
-
 ## Live telemetry
 
 <!-- TELEMETRY:START -->
