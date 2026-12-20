@@ -1,0 +1,45 @@
+name: Profile 3D contribution graph
+
+# yoshi389111/github-profile-3d-contrib — renders a 3D contribution
+# graph as SVG and commits it to profile-3d-contrib/ for the README.
+# Runs at 01:00 UTC so it never collides with the snake (00:30) or
+# Update profile (02:00) workflows, which also commit to main.
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-3d.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit 3D graph
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "3D contribution graph is already up to date"
+          else
+            git commit -m "chore(profile): refresh 3D contribution graph [skip ci]"
+            git push
+          fi

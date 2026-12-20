@@ -12,6 +12,9 @@
   <a href="https://github.com/raihan-rifat07?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/raihan-rifat07?style=flat-square&logo=github&label=followers&color=58a6ff"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=raihan-rifat07&style=flat-square&color=58a6ff&label=profile+views">
   <img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fraihan-rifat07&query=%24.public_repos&label=public%20repos&style=flat-square&color=58a6ff&logo=github">
+  <!-- TOTAL-STARS:START -->
+  <img alt="Total stars" src="https://img.shields.io/badge/total_stars-2-58a6ff?style=flat-square&logo=github">
+<!-- TOTAL-STARS:END -->
   <img alt="Open to collabs" src="https://img.shields.io/badge/Open_to-collaborations-2ea043?style=flat-square">
 </p>
 
@@ -67,15 +70,16 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 ## All projects
 
-14 public repos, all shipped in the first week — every one runs on real data, no mocks. One live demo so far ([MusicAPI](https://musicapiii.onrender.com)); the rest are self-hosted from their repos.
+<!-- PROJECTS:START -->
+22 public repos — every one runs on real data, no mocks. Live demos are marked below; the rest are self-hosted from their repos.
 
 ### Spotlight
 
 <table>
   <tr>
     <td width="50%">
-      <b><a href="https://github.com/raihan-rifat07/MusicAPI">MusicAPI</a></b> — YouTube Music-style streaming web app: search, play, lyrics and recommendations powered by JioSaavn. The only project with a live demo.<br>
-      <sub>Python · JavaScript · Flask</sub> · <a href="https://musicapiii.onrender.com">Live</a> · <a href="https://github.com/raihan-rifat07/MusicAPI">Repo</a>
+      <b><a href="https://github.com/raihan-rifat07/MusicAPI">MusicAPI</a></b> — YouTube Music-style streaming web app: search, play, lyrics and recommendations powered by JioSaavn.<br>
+      <sub>Python · JavaScript · Flask</sub> · <a href="https://github.com/raihan-rifat07/MusicAPI">Repo</a>
     </td>
     <td width="50%">
       <b><a href="https://github.com/raihan-rifat07/SfileUploaderAPI">SfileUploaderAPI</a></b> — sfile.co fully reverse-engineered: search, browse, chunked upload and download flow with a Next.js UI.<br>
@@ -89,9 +93,8 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
-| **[MusicAPI](https://github.com/raihan-rifat07/MusicAPI)** | YouTube Music-style streaming web app — search, play, lyrics and recommendations powered by JioSaavn. | Python · JavaScript · Flask | [Repo](https://github.com/raihan-rifat07/MusicAPI) · [Live](https://musicapiii.onrender.com) |
-| **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** | Telegram music bot and Mini App — discover, stream and download music with lyrics, playlists and listening history. | JavaScript | [Repo](https://github.com/raihan-rifat07/MusifyBot) |
-| **[Lonley](https://github.com/raihan-rifat07/Lonley)** | Nostalgia-inspired music archive with an immersive player, song requests and curated collections. | JavaScript · Next.js | [Repo](https://github.com/raihan-rifat07/Lonley) |
+| **[MusicAPI](https://github.com/raihan-rifat07/MusicAPI)** | YouTube Music-style streaming web app: search, play, lyrics and recommendations powered by JioSaavn. | Python · JavaScript · Flask | [Repo](https://github.com/raihan-rifat07/MusicAPI) |
+| **[MusifyBot](https://github.com/raihan-rifat07/MusifyBot)** | Telegram music bot and Mini App — discover, stream and download music with lyrics, playlists and listening history. | JavaScript | [Repo](https://github.com/raihan-rifat07/MusifyBot) · [Live](https://t.me/Musify07_Bot) |
 
 </details>
 
@@ -122,6 +125,25 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 
 </details>
 
+<details open>
+<summary><h3>More projects</h3></summary>
+
+| Project | What it does | Stack | Links |
+| :-- | :-- | :-- | :-- |
+| **[PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader)** | Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 1000… | JavaScript | [Repo](https://github.com/raihan-rifat07/PrimeDownloader) |
+| **[IPTV](https://github.com/raihan-rifat07/IPTV)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript | [Repo](https://github.com/raihan-rifat07/IPTV) |
+| **[GloryAPI](https://github.com/raihan-rifat07/GloryAPI)** | Rahat Glory panel rebuild — Free Fire guild glory farming panel: credits, bot squads, liv… | HTML | [Repo](https://github.com/raihan-rifat07/GloryAPI) |
+| **[runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev)** | Self-hosted GitHub Actions runners on demand — run workflows on your own machines. | JavaScript | [Repo](https://github.com/raihan-rifat07/runs-on.dev) · [Live](https://runs-on.dev) |
+| **[IpAPI](https://github.com/raihan-rifat07/IpAPI)** | IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, currenc… | TypeScript | [Repo](https://github.com/raihan-rifat07/IpAPI) |
+| **[register](https://github.com/raihan-rifat07/register)** | Grab your own sweet-looking '.is-a.dev' subdomain. | JavaScript | [Repo](https://github.com/raihan-rifat07/register) · [Live](https://is-a.dev) |
+| **[BoostPanel](https://github.com/raihan-rifat07/BoostPanel)** | BoostPanel is an iOS-inspired SMM reseller platform built with Node.js and SQLite, featur… | TypeScript | [Repo](https://github.com/raihan-rifat07/BoostPanel) |
+| **[is-a.bot](https://github.com/raihan-rifat07/is-a.bot)** | Grab your own sweet-looking '.is-a.bot' subdomain. | — | [Repo](https://github.com/raihan-rifat07/is-a.bot) · [Live](https://is-a.bot) |
+| **[LogosWorldAPI](https://github.com/raihan-rifat07/LogosWorldAPI)** | Logo catalogue API + MoeGallery UI — brand logos (PNG/SVG) from logos-world.net, referenc… | Vue | [Repo](https://github.com/raihan-rifat07/LogosWorldAPI) |
+
+</details>
+
+<!-- PROJECTS:END -->
+
 <p align="center">
   <a href="https://github.com/raihan-rifat07?tab=repositories"><img alt="Browse all repositories" src="https://img.shields.io/badge/Browse_all_repositories-%E2%86%92-58a6ff?style=for-the-badge&logo=github"></a>
 </p>
@@ -143,6 +165,10 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 </p>
 
 <p align="center">
+  <img src="profile-3d-contrib/profile-green-animate.svg" alt="3D contribution graph" width="100%">
+</p>
+
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raihan-rifat07/raihan-rifat07/output/snake-dark.svg">
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/raihan-rifat07/raihan-rifat07/output/snake.svg" width="100%">
@@ -152,6 +178,17 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 <p align="center">
   <a href="https://gitfut.com/raihan-rifat07?country=AR"><img src="https://gitfut.com/raihan-rifat07.png?country=AR" alt="GitFut card — Raihan, 58 Bronze CAM" width="240"></a>
 </p>
+
+## Achievements
+
+<!-- ACHIEVEMENTS:START -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/achievements-dark.svg">
+  <img alt="Achievements — Quickdraw, Pull Shark, YOLO" src="assets/achievements-light.svg" width="100%">
+</picture>
+</p>
+<!-- ACHIEVEMENTS:END -->
 
 ## Live telemetry
 
@@ -179,15 +216,6 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 <p align="center">
   <img src="assets/metrics/metrics.plugin.reactions.svg" alt="Comment reactions" width="100%">
 </p>
-
-<!-- Achievements embed removed for now: lowlighter/metrics renders an
-     "Unexpected error" box instead of achievements (its query uses the
-     deprecated classic Projects API). The SVG still regenerates daily;
-     re-add the embed below once upstream fixes it:
-<p align="center">
-  <img src="assets/metrics/metrics.plugin.achievements.svg" alt="Achievements" width="100%">
-</p>
--->
 
 <p align="center">
   <img src="assets/metrics/metrics.plugin.pagespeed.svg" alt="PageSpeed scores with detailed report" width="100%">
