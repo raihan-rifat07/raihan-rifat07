@@ -71,7 +71,7 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## All projects
 
 <!-- PROJECTS:START -->
-22 public repos — every one runs on real data, no mocks. Live demos are marked below; the rest are self-hosted from their repos.
+21 public repos — every one runs on real data, no mocks. Live demos are marked below; the rest are self-hosted from their repos.
 
 ### Spotlight
 
@@ -132,7 +132,6 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | :-- | :-- | :-- | :-- |
 | **[PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader)** | Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 1000… | JavaScript | [Repo](https://github.com/raihan-rifat07/PrimeDownloader) |
 | **[IPTV](https://github.com/raihan-rifat07/IPTV)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript | [Repo](https://github.com/raihan-rifat07/IPTV) |
-| **[GloryAPI](https://github.com/raihan-rifat07/GloryAPI)** | Rahat Glory panel rebuild — Free Fire guild glory farming panel: credits, bot squads, liv… | HTML | [Repo](https://github.com/raihan-rifat07/GloryAPI) |
 | **[runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev)** | Self-hosted GitHub Actions runners on demand — run workflows on your own machines. | JavaScript | [Repo](https://github.com/raihan-rifat07/runs-on.dev) · [Live](https://runs-on.dev) |
 | **[IpAPI](https://github.com/raihan-rifat07/IpAPI)** | IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, currenc… | TypeScript | [Repo](https://github.com/raihan-rifat07/IpAPI) |
 | **[register](https://github.com/raihan-rifat07/register)** | Grab your own sweet-looking '.is-a.dev' subdomain. | JavaScript | [Repo](https://github.com/raihan-rifat07/register) · [Live](https://is-a.dev) |
@@ -216,9 +215,9 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 <!-- ACTIVITY:START -->
 - [PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader) · `2026-12-16` · JavaScript — Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 10…
 - [IPTV](https://github.com/raihan-rifat07/IPTV) · `2026-12-15` · TypeScript — IPTV streaming platform with channel lists, player UI, and playlist auto-update support.
-- [GloryAPI](https://github.com/raihan-rifat07/GloryAPI) · `2026-12-13` · HTML — Rahat Glory panel rebuild — Free Fire guild glory farming panel: credits, bot squads, l…
 - [runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev) · `2026-12-12` · JavaScript — Self-hosted GitHub Actions runners on demand — run workflows on your own machines.
 - [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-12` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
+- [IpAPI](https://github.com/raihan-rifat07/IpAPI) · `2026-12-11` · TypeScript — IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, curre…
 <!-- ACTIVITY:END -->
 
 <details>
