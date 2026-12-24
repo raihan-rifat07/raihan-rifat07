@@ -13,7 +13,7 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=raihan-rifat07&style=flat-square&color=58a6ff&label=profile+views">
   <img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fraihan-rifat07&query=%24.public_repos&label=public%20repos&style=flat-square&color=58a6ff&logo=github">
   <!-- TOTAL-STARS:START -->
-  <img alt="Total stars" src="https://img.shields.io/badge/total_stars-2-58a6ff?style=flat-square&logo=github">
+  <img alt="Total stars" src="https://img.shields.io/badge/total_stars-3-58a6ff?style=flat-square&logo=github">
 <!-- TOTAL-STARS:END -->
   <img alt="Open to collabs" src="https://img.shields.io/badge/Open_to-collaborations-2ea043?style=flat-square">
 </p>
@@ -131,13 +131,13 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
 | **[PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader)** | Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 1000… | JavaScript | [Repo](https://github.com/raihan-rifat07/PrimeDownloader) |
+| **[LogosWorldAPI](https://github.com/raihan-rifat07/LogosWorldAPI)** | Logo catalogue API + MoeGallery UI — brand logos (PNG/SVG) from logos-world.net, referenc… | Vue | [Repo](https://github.com/raihan-rifat07/LogosWorldAPI) |
 | **[IPTV](https://github.com/raihan-rifat07/IPTV)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript | [Repo](https://github.com/raihan-rifat07/IPTV) |
-| **[runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev)** | Self-hosted GitHub Actions runners on demand — run workflows on your own machines. | JavaScript | [Repo](https://github.com/raihan-rifat07/runs-on.dev) · [Live](https://runs-on.dev) |
 | **[IpAPI](https://github.com/raihan-rifat07/IpAPI)** | IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, currenc… | TypeScript | [Repo](https://github.com/raihan-rifat07/IpAPI) |
+| **[runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev)** | Self-hosted GitHub Actions runners on demand — run workflows on your own machines. | JavaScript | [Repo](https://github.com/raihan-rifat07/runs-on.dev) · [Live](https://runs-on.dev) |
 | **[register](https://github.com/raihan-rifat07/register)** | Grab your own sweet-looking '.is-a.dev' subdomain. | JavaScript | [Repo](https://github.com/raihan-rifat07/register) · [Live](https://is-a.dev) |
 | **[BoostPanel](https://github.com/raihan-rifat07/BoostPanel)** | BoostPanel is an iOS-inspired SMM reseller platform built with Node.js and SQLite, featur… | TypeScript | [Repo](https://github.com/raihan-rifat07/BoostPanel) |
 | **[is-a.bot](https://github.com/raihan-rifat07/is-a.bot)** | Grab your own sweet-looking '.is-a.bot' subdomain. | — | [Repo](https://github.com/raihan-rifat07/is-a.bot) · [Live](https://is-a.bot) |
-| **[LogosWorldAPI](https://github.com/raihan-rifat07/LogosWorldAPI)** | Logo catalogue API + MoeGallery UI — brand logos (PNG/SVG) from logos-world.net, referenc… | Vue | [Repo](https://github.com/raihan-rifat07/LogosWorldAPI) |
 
 </details>
 
@@ -213,11 +213,11 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Recent activity
 
 <!-- ACTIVITY:START -->
-- [PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader) · `2026-12-16` · JavaScript — Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 10…
-- [IPTV](https://github.com/raihan-rifat07/IPTV) · `2026-12-15` · TypeScript — IPTV streaming platform with channel lists, player UI, and playlist auto-update support.
-- [runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev) · `2026-12-12` · JavaScript — Self-hosted GitHub Actions runners on demand — run workflows on your own machines.
-- [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-12` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
-- [IpAPI](https://github.com/raihan-rifat07/IpAPI) · `2026-12-11` · TypeScript — IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, curre…
+- [PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI) · `2026-12-23` · HTML — PinterestAPI — search and download from Pinterest without limits. Search pins, boards, …
+- [SfileUploaderAPI](https://github.com/raihan-rifat07/SfileUploaderAPI) · `2026-12-23` · TypeScript — SFileX — a Next.js frontend on top of a reverse-engineered sfile.co API. Search, browse…
+- [PasteBin](https://github.com/raihan-rifat07/PasteBin) · `2026-12-23` · TypeScript — A minimalist Pastebin-style platform designed for speed and simplicity. Create, share, …
+- [NewsAPI](https://github.com/raihan-rifat07/NewsAPI) · `2026-12-23` · JavaScript — A multi-source news aggregator pulling from 25 sources. Get articles, video news with d…
+- [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-23` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
 <!-- ACTIVITY:END -->
 
 <details>
