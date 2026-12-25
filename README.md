@@ -131,8 +131,8 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 | Project | What it does | Stack | Links |
 | :-- | :-- | :-- | :-- |
 | **[PrimeDownloader](https://github.com/raihan-rifat07/PrimeDownloader)** | Download any video — ad-free. YouTube, TikTok, Instagram, Facebook, X, Pinterest and 1000… | JavaScript | [Repo](https://github.com/raihan-rifat07/PrimeDownloader) |
+| **[IPTV](https://github.com/raihan-rifat07/IPTV)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript | [Repo](https://github.com/raihan-rifat07/IPTV) · [Live](https://iptv-seven-olive.vercel.app) |
 | **[LogosWorldAPI](https://github.com/raihan-rifat07/LogosWorldAPI)** | Logo catalogue API + MoeGallery UI — brand logos (PNG/SVG) from logos-world.net, referenc… | Vue | [Repo](https://github.com/raihan-rifat07/LogosWorldAPI) |
-| **[IPTV](https://github.com/raihan-rifat07/IPTV)** | IPTV streaming platform with channel lists, player UI, and playlist auto-update support. | TypeScript | [Repo](https://github.com/raihan-rifat07/IPTV) |
 | **[IpAPI](https://github.com/raihan-rifat07/IpAPI)** | IP intelligence API — geolocation, ASN, ISP, reverse DNS, CIDR tools, local time, currenc… | TypeScript | [Repo](https://github.com/raihan-rifat07/IpAPI) |
 | **[runs-on.dev](https://github.com/raihan-rifat07/runs-on.dev)** | Self-hosted GitHub Actions runners on demand — run workflows on your own machines. | JavaScript | [Repo](https://github.com/raihan-rifat07/runs-on.dev) · [Live](https://runs-on.dev) |
 | **[register](https://github.com/raihan-rifat07/register)** | Grab your own sweet-looking '.is-a.dev' subdomain. | JavaScript | [Repo](https://github.com/raihan-rifat07/register) · [Live](https://is-a.dev) |
@@ -213,11 +213,11 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- [IPTV](https://github.com/raihan-rifat07/IPTV) · `2026-12-24` · TypeScript — IPTV streaming platform with channel lists, player UI, and playlist auto-update support.
 - [PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI) · `2026-12-23` · HTML — PinterestAPI — search and download from Pinterest without limits. Search pins, boards, …
 - [SfileUploaderAPI](https://github.com/raihan-rifat07/SfileUploaderAPI) · `2026-12-23` · TypeScript — SFileX — a Next.js frontend on top of a reverse-engineered sfile.co API. Search, browse…
 - [PasteBin](https://github.com/raihan-rifat07/PasteBin) · `2026-12-23` · TypeScript — A minimalist Pastebin-style platform designed for speed and simplicity. Create, share, …
 - [NewsAPI](https://github.com/raihan-rifat07/NewsAPI) · `2026-12-23` · JavaScript — A multi-source news aggregator pulling from 25 sources. Get articles, video news with d…
-- [MusicAPI](https://github.com/raihan-rifat07/MusicAPI) · `2026-12-23` · CSS — A YouTube Music-style web player bringing JioSaavn, Spotify, and Gaana together in one …
 <!-- ACTIVITY:END -->
 
 <details>
