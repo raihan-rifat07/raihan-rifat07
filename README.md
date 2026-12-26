@@ -13,7 +13,7 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=raihan-rifat07&style=flat-square&color=58a6ff&label=profile+views">
   <img alt="Public repos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fraihan-rifat07&query=%24.public_repos&label=public%20repos&style=flat-square&color=58a6ff&logo=github">
   <!-- TOTAL-STARS:START -->
-  <img alt="Total stars" src="https://img.shields.io/badge/total_stars-3-58a6ff?style=flat-square&logo=github">
+  <img alt="Total stars" src="https://img.shields.io/badge/total_stars-2-58a6ff?style=flat-square&logo=github">
 <!-- TOTAL-STARS:END -->
   <img alt="Open to collabs" src="https://img.shields.io/badge/Open_to-collaborations-2ea043?style=flat-square">
 </p>
@@ -213,8 +213,8 @@ I design and build web apps and APIs — mostly solo, mostly in a week, mostly b
 ## Recent activity
 
 <!-- ACTIVITY:START -->
+- [PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI) · `2026-12-25` · HTML — PinterestAPI — search and download from Pinterest without limits. Search pins, boards, …
 - [IPTV](https://github.com/raihan-rifat07/IPTV) · `2026-12-24` · TypeScript — IPTV streaming platform with channel lists, player UI, and playlist auto-update support.
-- [PinterestAPI](https://github.com/raihan-rifat07/PinterestAPI) · `2026-12-23` · HTML — PinterestAPI — search and download from Pinterest without limits. Search pins, boards, …
 - [SfileUploaderAPI](https://github.com/raihan-rifat07/SfileUploaderAPI) · `2026-12-23` · TypeScript — SFileX — a Next.js frontend on top of a reverse-engineered sfile.co API. Search, browse…
 - [PasteBin](https://github.com/raihan-rifat07/PasteBin) · `2026-12-23` · TypeScript — A minimalist Pastebin-style platform designed for speed and simplicity. Create, share, …
 - [NewsAPI](https://github.com/raihan-rifat07/NewsAPI) · `2026-12-23` · JavaScript — A multi-source news aggregator pulling from 25 sources. Get articles, video news with d…
